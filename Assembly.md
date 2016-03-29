@@ -2,6 +2,8 @@
 
 Should you wish to use them, we have provided terminals and headers for the power input, LED output, and data connections.
 
+**It is STRONGLY recommended to use flux cleaner (or a water-soluble flux) so that any excess flux between the pins on the power input and LED output terminals can be removed!**
+
 When soldering the terminals, keep in mind that with the large pins, plated holes, and traces on the PCB, a fair amount of solder and heat may be required to get a good joint. It is recommended to use tape or "helping hands" to hold the PCB and terminals securely in place while soldering.
 
 For the power input on the left-hand side of the PCB, one of the 2-pin terminal blocks is used.
