@@ -1,6 +1,6 @@
 ### Assembly
 
-We have provided terminals and headers, should you wish to use them, for the power input, LED output, and data connections.
+Should you wish to use them, we have provided terminals and headers for the power input, LED output, and data connections.
 
 When soldering the terminals, keep in mind that with the large pins, plated holes, and traces on the PCB, a fair amount of solder and heat may be required to get a good joint. It is recommended to use tape or "helping hands" to hold the PCB and terminals securely in place while soldering.
 
