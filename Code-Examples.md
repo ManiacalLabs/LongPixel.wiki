@@ -8,7 +8,7 @@ For this example, an Arduino Uno was used. To use the hardware SPI interface on 
 
 ***Insert pic of Arduino setup here***
 
-###Arduino Example Code
+### Arduino Example Code
 
 After you have installed the FastLED library linked above, copy the below code into a new project:
 
