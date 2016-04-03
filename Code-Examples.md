@@ -1,6 +1,69 @@
 # Arduino
 
-***FastLED Code Here***
+NOTE: This example requires the Fast LED Library ([https://github.com/FastLED/FastLED/releases](https://github.com/FastLED/FastLED/releases)).
+
+### Arduino Hook-Up
+
+For this example, an Arduino Uno was used. To use the hardware SPI interface on this device, pin 13 is the Clock ('Ci') connection, and pin 11 is the Data ('Di') connection. _Your pinout may be different depending on the device you use._ Check your devices' documentation to find the correct hardware SPI clock and data pins.
+
+***Insert pic of Arduino setup here***
+
+###Arduino Example Code
+
+After you have installed the FastLED library linked above, copy the below code into a new project:
+
+```java
+#include<FastLED.h>
+
+#define NUM_LEDS 2      //Number of LongPixels in the chain
+#define BRIGHTNESS 128  //Max LED Brightness, 1-255
+
+CRGBArray<NUM_LEDS> leds;
+
+/*
+ * HW SPI: 
+ * Pin 13 = CLK
+ * Pin 11 = MOSI (DATA)
+ */
+
+void setup()
+{ 
+  FastLED.addLeds<WS2801, RGB>(leds, NUM_LEDS);
+  FastLED.setBrightness(BRIGHTNESS);
+}
+
+void loop(){ 
+
+  static uint8_t hue;
+
+  fill_solid(leds, NUM_LEDS, CRGB::Red);
+  FastLED.show();
+  FastLED.delay(500);
+
+  fill_solid(leds, NUM_LEDS, CRGB::Green);
+  FastLED.show();
+  FastLED.delay(500);
+
+  fill_solid(leds, NUM_LEDS, CRGB::Blue);
+  FastLED.show();
+  FastLED.delay(500);
+
+  fill_solid(leds, NUM_LEDS, CRGB::White);
+  FastLED.show();
+  FastLED.delay(500);
+
+  fill_solid(leds, NUM_LEDS, CRGB::Black);
+  FastLED.show();
+  FastLED.delay(500);
+
+  while (1) {
+    fill_solid(leds, NUM_LEDS, CHSV(hue++,255,255));
+    FastLED.show();
+    FastLED.delay(10);
+    if(hue>360){hue=1;}
+  }
+}
+```
 
 # BiblioPixel 
 
