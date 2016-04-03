@@ -12,7 +12,7 @@ For this example, an Arduino Uno was used. To use the hardware SPI interface on 
 
 After you have installed the FastLED library linked above, copy the below code into a new project:
 
-```java
+```arduino
 #include<FastLED.h>
 
 #define NUM_LEDS 2      //Number of LongPixels in the chain
