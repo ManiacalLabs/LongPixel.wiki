@@ -8,7 +8,7 @@ For this example, an Arduino Uno was used. To use the hardware SPI interface on 
 
 ### Arduino Example Code
 
-After you have installed the FastLED library linked above, copy the below code into a new project:
+After you have installed the FastLED library linked above, copy the below code into a new project. If all is working, you should see the LEDs connected to your LongPixel flash Red, Green, Blue, White, Black, and then start a color cycling pattern. Note that this also serves as a verification that the R/G/B channels on your LEDs are connected the right way. If you see a pattern different from R->G->B, check your LED connections on the LongPixel.
 
 ```arduino
 #include<FastLED.h>
