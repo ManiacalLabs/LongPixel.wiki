@@ -6,8 +6,6 @@ NOTE: This example requires the Fast LED Library ([https://github.com/FastLED/Fa
 
 For this example, an Arduino Uno was used. To use the hardware SPI interface on this device, pin 13 is the Clock ('Ci') connection, and pin 11 is the Data ('Di') connection. _Your pinout may be different depending on the device you use._ Check your devices' documentation to find the correct hardware SPI clock and data pins.
 
-***Insert pic of Arduino setup here***
-
 ### Arduino Example Code
 
 After you have installed the FastLED library linked above, copy the below code into a new project:
