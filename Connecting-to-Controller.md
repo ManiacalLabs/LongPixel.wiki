@@ -1,4 +1,4 @@
-The LongPixel uses the MOSI and SCLK pins of the common SPI port, available on most micro-controllers and single board computers. Therefor, connecting to your controller of choice will depend on the controller. 
+The LongPixel uses the MOSI and SCLK pins of the common SPI port, available on most micro-controllers and single board computers. Therefore, connecting to your controller of choice will depend on the controller. 
 
 **Note**: Below, Di refers to Long Pixel Data In and Ci refers to Long Pixel Clock In. Ground is not specifically referenced since most controllers have multiple ground pins. Any ground on the controller can be connected to the Long Pixel ground, but you must connect one!
 
