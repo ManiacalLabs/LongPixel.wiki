@@ -1,2 +1,14 @@
-# Before You Begin
+## Before You Begin
+
+As stated before, it is assumed that the you, the user, have a basic Electronics understanding. The LongPixel is not designed for or intended to be used by those that are unfamiliar with or uncomfortable building/using (potentially) high current DC systems. We do not feel that the LongPixel itself presents any serious hazards when the specifications listed below are observed. That said, since it is up to you, the user, to integrate the LongPixel into your desired system, we expect you to use good judgement. If in doubt, please feel free to ask questions.
+
+## Power Specifications
+
+Input Voltage Range: 12-24VDC (most strips that the LongPixel supports are either 12 or 24VDC)
+
+Maximum Current per Channel: 4A
+Maximum Total Device Current: 10A
+*Please Note!* While there are 3 channels, the maximum device current is NOT 4A x 3 = 12A!
+
+##
 
