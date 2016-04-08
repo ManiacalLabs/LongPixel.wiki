@@ -7,6 +7,7 @@ As stated before, it is assumed that the you, the user, have a basic Electronics
 Input Voltage Range: 12-24VDC (most strips that the LongPixel supports are either 12 or 24VDC)
 
 Maximum Current per Channel: 4A
+
 Maximum Total Device Current: **10A**
 
 **Please Note!** While there are 3 channels, the maximum device current is NOT 4A x 3 = 12A! The 10A Max Device Current is set to avoid excess heat build-up. If the LongPixel is in an enclosed case, this could be very important (we strongly recommend a vented enclosure).
