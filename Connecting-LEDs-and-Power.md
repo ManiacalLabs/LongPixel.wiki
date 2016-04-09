@@ -14,11 +14,15 @@ Maximum Total Device Current: **10A**
 
 ## Connecting Input Power
 
+-----Insert Power/LED hookup pic here------
+
 V+ and GND are marked on the front and rear silkscreens. When viewing the board face-up with the 'Maniacal Labs LongPixel' label on top, the power connections are on the left-hand side. V+ is on top, GND is below it.
 
 ## Connecting LEDs 
 
-When viewing the board face-up with the 'Maniacal Labs LongPixel' label on top, the LED connections are on the right-hand side. From top to bottom: V+ (12-24VDC), R, G, B. 
+When viewing the board face-up with the 'Maniacal Labs LongPixel' label on top, the LED connections are on the right-hand side. From top to bottom: V+ (12-24VDC), R, G, B.
 
-**Please Note!** Not all LED manufacturers use the same pinout (as in the example photos). Be sure you identify which wire corresponds to which color channel on your LED strip. _Also not that wire colors may not match their color channels!_
+-----Insert LED hookup pic here------
+
+**Please Note!** Not all LED manufacturers use the same pinout (as in the example photos). Be sure you identify which wire corresponds to which color channel on your LED strip. _Also note that wire colors may not match their color channels!_
 
