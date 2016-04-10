@@ -14,4 +14,4 @@ For the LED output on the right-hand side of the board, two of the terminal bloc
 
 The 3-pin Input and Output headers should be much easier to soldier as they don't connect directly to the large power and ground traces on the bottom of the PCB. Again, make sure they're held securely and apply solder as needed.
 
-&#9754; [[Assembly]]    |    [[Connecting LEDs and Power]] &#9755;
+&#9754; [[Unboxing]]    |    [[Connecting LEDs and Power]] &#9755;
