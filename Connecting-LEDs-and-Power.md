@@ -1,6 +1,6 @@
 ## Before You Begin
 
-As stated before, it is assumed that the you, the user, have a basic Electronics understanding. The LongPixel is not designed for or intended to be used by those that are unfamiliar with or uncomfortable building/using (potentially) high current DC systems. We do not feel that the LongPixel itself presents any serious hazards when the specifications listed below are observed. That said, since it is up to you, the user, to integrate the LongPixel into your desired system, we expect you to use good judgement. If in doubt, please feel free to ask questions.
+As stated before, it is assumed that the you, the user, have a basic Electronics understanding. The LongPixel is not designed for those that are unfamiliar with or uncomfortable building/using (potentially) high current DC systems. We do not feel that the LongPixel itself presents any serious hazards when the specifications listed below are observed. That said, since it is up to you, the user, to integrate the LongPixel into your desired system, we expect you to use good judgement. If in doubt, please feel free to ask questions.
 
 ## Power Specifications
 
@@ -17,6 +17,12 @@ Maximum Total Device Current: **10A**
 -----Insert Power/LED hookup pic here------
 
 V+ and GND are marked on the front and rear silkscreens. When viewing the board face-up with the 'Maniacal Labs LongPixel' label on top, the power connections are on the left-hand side. V+ is on top, GND is below it.
+
+### Power Supply Recommendations
+
+When designing your system, it is a good idea to determine power supply requirements based on the Absolute Maximum conditions that could be seen based on the maximum ratings of the LEDs you are using. Even if you intend to use software settings to run the LEDs at a lower brightness, it is still a good idea to make sure your power supply could handle a scenario where the LEDs are drawing their maximum rated power (e.g. full brightness, all white).
+
+Since the power supply is one of the most important parts of an LED system, we definitely recommend going with something that you know to be good quality. A little bit extra money spent to get a good quality power supply will go a long way. Here's an example of the kinds of power supplies we've used in some of our projects: [Mean Well Power Supplies](http://www.amazon.com/s/ref=nb_sb_noss_1?url=search-alias%3Daps&field-keywords=mean+well+power+supply)
 
 ## Connecting LEDs 
 
