@@ -4,6 +4,6 @@
 
 ##### Using the LongPixel
 * [[Connecting LEDs and Power]]
-* [[Conecting to Controller]]
+* [[Connecting to Controller]]
     * [[Chaining]]
 * [[Code Examples]]
