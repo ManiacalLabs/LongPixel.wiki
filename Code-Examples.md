@@ -102,3 +102,5 @@ for i in range(255):
         led.update()
         time.sleep(0.1)
 ```
+
+&#9754; [[Chaining]]
