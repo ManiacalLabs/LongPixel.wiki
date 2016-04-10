@@ -28,7 +28,7 @@ Since the power supply is one of the most important parts of an LED system, we d
 
 When viewing the board face-up with the 'Maniacal Labs LongPixel' label on top, the LED connections are on the right-hand side. From top to bottom: V+ (12-24VDC), R, G, B.
 
-[[img/LEDHookup.jpg]]
+[[img/LEDHookup_2.jpg]]
 
 **Please Note!** Not all LED manufacturers use the same pinout (as in the example photos). Be sure you identify which wire corresponds to which color channel on your LED strip. _Also note that wire colors may not match their color channels!_
 
