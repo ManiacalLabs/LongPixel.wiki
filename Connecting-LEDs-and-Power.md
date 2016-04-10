@@ -32,3 +32,4 @@ When viewing the board face-up with the 'Maniacal Labs LongPixel' label on top, 
 
 **Please Note!** Not all LED manufacturers use the same pinout (as in the example photos). Be sure you identify which wire corresponds to which color channel on your LED strip. _Also note that wire colors may not match their color channels!_
 
+&#9754; [[Connecting LEDs and Power]]    |    [[Connecting to Controller]] &#9755;
