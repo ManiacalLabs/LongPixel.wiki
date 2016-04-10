@@ -9,3 +9,5 @@ If you have any suggestions for how to improve this guide, please let us know!
 This guide is written with the assumption that the user has a basic understanding of electronics and soldering, and a basic knowledge of micro-controllers (Arduino and Raspberry Pi, specifically). 
 
 _*By using the LongPixel, you agree to do so at your own risk. Maniacal Labs assumes no responsibility for any damage caused as a result of using the LongPixel._
+
+[[Unboxing]] &#9755;
