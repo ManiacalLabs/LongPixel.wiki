@@ -26,3 +26,4 @@ The Pi generally requires using the actual SPI pins connected to /dev/spidev0.0 
 - 19 -> Di
 - 23 -> Ci
 
+&#9754; [[Connecting LEDs and Power]]    |    [[Chaining]] &#9755;
