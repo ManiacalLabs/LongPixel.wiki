@@ -9,3 +9,5 @@ Check that you have the following parts:
 * 1 - LongPixel PCB with all SMD parts pre-assembled
 * 3 - 2-Pin screw terminal blocks (they are designed to slide together, which you'll do with two of them)
 * 2 - 3-Pin 0.1" male headers (for the controller input and output)
+
+&#9754; [[Home]]    |    [[Assembly]] &#9755;
